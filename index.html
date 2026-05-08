@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Dice Roller</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg-blobs" aria-hidden="true"></div>
+
+  <main class="app">
+    <header class="header">
+      <div class="lang-switch" aria-label="Language">
+        <button type="button" class="lang-btn is-active" data-lang="en">EN</button>
+        <button type="button" class="lang-btn" data-lang="cs">CZ</button>
+      </div>
+      <p class="tagline" data-i18n="tagline">no physical dice? no problem</p>
+      <h1 class="title" data-i18n="title">Dice Roller</h1>
+    </header>
+
+    <div class="card">
+      <div class="dice-stage">
+        <div class="dice" id="dice" aria-label="Dice showing 1" role="img">
+          <div class="dot dot-center"></div>
+        </div>
+      </div>
+
+      <p class="result" id="result" data-i18n="ready">Tap roll to begin!</p>
+
+      <button type="button" class="btn-roll" id="btn-roll" data-i18n="roll">
+        Roll
+      </button>
+
+      <div class="history" id="history" aria-label="Roll history"></div>
+    </div>
+
+    <p class="hint" id="hint" data-i18n="hint">Click the button or press <kbd>Space</kbd> to roll.</p>
+  </main>
+
+  <script src="dice.js"></script>
+</body>
+</html>
