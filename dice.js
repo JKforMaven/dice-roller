@@ -17,7 +17,7 @@ const TRANSLATIONS = {
     title: "Hod kostkou",
     ready: "Klikni a hoď!",
     roll: "Hodit",
-    rolling: "Háží se...",
+    rolling: "Házíš...",
     result: (n) => `Padlo ${n}!`,
     hint: 'Klikni na tlačítko nebo stiskni <kbd>mezerník</kbd>.',
     diceAria: (n) => `Kostka ukazuje ${n}`,
